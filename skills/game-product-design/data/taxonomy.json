@@ -1,0 +1,57 @@
+{
+  "levels": {
+    "L0": "workflow stages",
+    "L1": "categories",
+    "L2": "domains in this skill"
+  },
+  "domains": [
+    {
+      "domain": "tactics",
+      "title": "Product & Game Tactics",
+      "entries": 20,
+      "category": "product-strategy",
+      "stage": "stage-4-behavior",
+      "file": "data/product-game-tactics.csv"
+    },
+    {
+      "domain": "psychology",
+      "title": "Product Psychology Principles",
+      "entries": 20,
+      "category": "product-strategy",
+      "stage": "stage-4-behavior",
+      "file": "data/product-psychology-principles.csv"
+    },
+    {
+      "domain": "economy",
+      "title": "Game Economy Mechanics",
+      "entries": 10,
+      "category": "game-design",
+      "stage": "stage-4-behavior",
+      "file": "data/game-economy-mechanics.csv"
+    },
+    {
+      "domain": "polish",
+      "title": "Game Polish & Feel",
+      "entries": 12,
+      "category": "game-design",
+      "stage": "stage-5-motion-3d",
+      "file": "data/game-polish-feel.csv"
+    },
+    {
+      "domain": "maps",
+      "title": "Game Design Maps",
+      "entries": 19,
+      "category": "game-design",
+      "stage": "stage-1-strategy",
+      "file": "data/game-design-maps.csv"
+    },
+    {
+      "domain": "3d",
+      "title": "Realistic 3D Studio Prompting",
+      "entries": 12,
+      "category": "motion-3d",
+      "stage": "stage-5-motion-3d",
+      "file": "data/realistic-3d-prompting.csv"
+    }
+  ]
+}
