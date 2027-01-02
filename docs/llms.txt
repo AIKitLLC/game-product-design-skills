@@ -1,0 +1,29 @@
+# Game & Product Design Skills (AI Kit Edition)
+
+> Agent skill for Claude Code, Codex, Cursor and other agents that read SKILL.md: 20 product and game tactics, 20 product psychology principles, 10 game economy mechanics, 12 polish and game-feel tricks, 19 one-page game design maps, a 12-entry realistic 3D prompting roadmap, and one master prompt. MIT. Install: `npx skills add AIKitLLC/game-product-design-skills`
+
+Use it when designing or reviewing game loops, retention, progression, economies, credits or pricing, onboarding, rewards, game feel, UI polish, or realistic 3D scenes. It extends UI UX Pro Max by Next Level Builder (MIT).
+
+## Skill
+
+- [SKILL.md](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/SKILL.md): entry point the agent loads
+- [Master prompt](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/MASTER-PROMPT.txt): one copy-paste prompt that chains all domains
+- [search.py](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/scripts/search.py): local search over the CSV knowledge base
+
+## Domains
+
+- [Product and game tactics](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/product-game-tactics.md)
+- [Product psychology principles](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/product-psychology-principles.md)
+- [Game economy mechanics](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-economy-mechanics.md)
+- [Polish and game feel](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-polish-feel.md)
+- [One-page game design maps](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-design-maps.md)
+- [Realistic 3D studio prompting](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/3d-studio-prompting.md)
+
+## Guides
+
+- [One-page game design with an AI agent](https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/)
+
+## Optional
+
+- [Repository](https://github.com/AIKitLLC/game-product-design-skills)
+- [Release v1.0.0](https://github.com/AIKitLLC/game-product-design-skills/releases/tag/v1.0.0)
