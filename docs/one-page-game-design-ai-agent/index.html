@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Map Your Game on One Page with an AI Coding Agent | AI Kit</title>
+<meta name="description" content="Use an AI coding agent and the game-product-design skill to index your game's systems, draw a focused one-page design map, and review it for missing rules.">
+<link rel="canonical" href="https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Map Your Game on One Page with an AI Coding Agent">
+<meta property="og:description" content="Use an AI coding agent and the game-product-design skill to index your game's systems, draw a focused one-page design map, and review it for missing rules.">
+<meta property="og:url" content="https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/">
+<meta property="og:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TonyAtAIKit">
+<meta name="twitter:title" content="How to Map Your Game on One Page with an AI Coding Agent">
+<meta name="twitter:description" content="Use an AI coding agent and the game-product-design skill to index your game's systems, draw a focused one-page design map, and review it for missing rules.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<style>
+:root{--bg:#f3efe6;--ink:#1f2421;--mute:#5a5f5a;--line:#d9d3c5;--accent:#b4532a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Helvetica,Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:40px 24px 64px}
+nav{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}nav a{color:var(--mute)}
+h1{font-size:40px;line-height:1.15;margin:48px 0 14px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--mute);max-width:680px}
+pre{background:#1f2421;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow:auto;font-size:15px}
+.cta{display:inline-block;margin:8px 0 28px;padding:12px 22px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+img{width:100%;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}a{color:var(--accent)}
+h2{margin-top:44px;font-size:24px}footer{margin-top:56px;font-size:14px;color:var(--mute)}
+pre.prompt{white-space:pre-wrap}li{margin:6px 0}code{font-size:.92em;overflow-wrap:anywhere}@media(max-width:560px){h1{font-size:32px}.w{padding:28px 16px 48px}table{font-size:14px}th,td{padding:8px 4px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Map Your Game on One Page with an AI Coding Agent",
+  "description": "Use an AI coding agent and the game-product-design skill to index your game's systems, draw a focused one-page design map, and review it for missing rules.",
+  "url": "https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/",
+  "inLanguage": "en",
+  "image": "https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Kit LLC",
+    "url": "https://ai-kit.net"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Install the skill",
+      "text": "Install the game-product-design skill with npx skills add AIKitLLC/game-product-design-skills.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Index your game systems",
+      "text": "Ask the agent to index every system by ID, rule owner, inputs, outputs and page question, then wait for you to choose which systems to draw.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/#index"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Search the maps catalog",
+      "text": "Have the agent search the maps domain with scripts/search.py and use --full to read the layout and instructions for each guide.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/#search"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Draw a focused one-pager",
+      "text": "Give each page one reader, one precise question, a labeled diagram, two comparison cases and a one-line decision.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/#draw"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Review the page without explaining it",
+      "text": "Have a new reader trace an answer using only the page, and separate drawing fixes from gameplay changes.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/#review"
+    }
+  ]
+}
+</script>
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+</head>
+<body><div class="w">
+<nav><strong>AI Kit</strong><span><a href="../">Game &amp; product design skills</a> · <a href="https://github.com/AIKitLLC/game-product-design-skills">GitHub</a> · <a href="https://ai-kit.net">ai-kit.net</a></span></nav>
+<main>
+<h1>How to map your game on one page with an AI coding agent</h1>
+<p class="lede">Before asking an agent to write gameplay code, have it list your systems and draw the few pages that settle a design question. This guide uses the <code>maps</code> domain of the <code>game-product-design</code> skill.</p>
+
+<p>The skill's <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-design-maps.md">game design maps catalog</a> contains 19 guides for indexing systems, progression, loops, resources and interactions. The guides are credited to David Norman, using a method by Stone Librande. Their common workflow is to index systems first, ask you to choose, and wait for your selection.</p>
+
+<h2 id="install">1. Install the skill</h2>
+<pre>npx skills add AIKitLLC/game-product-design-skills</pre>
+<p>The skill asks the agent to read its <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/MASTER-PROMPT.txt"><code>MASTER-PROMPT.txt</code></a> first and then search the relevant catalog before designing. The search script uses only the Python 3 standard library.</p>
+
+<h2 id="index">2. Start with a system index</h2>
+<p>Describe your game in plain terms and tell the agent to stop before drawing. This example uses the fictional harbor game from the catalog:</p>
+<pre class="prompt">Use the game-product-design skill and its maps catalog.
+My player moves timber, builds boats and fulfills contracts
+to open new ports. The mill makes 4 planks per hour.
+Each boat costs 8 planks. A contract needs 3 boats by hour 4.
+
+Search the maps catalog and index my game by ID, system,
+rule, inputs, outputs and page question. Flag gaps.
+Ask which IDs to draw, then stop and wait for my answer.
+After I answer, draw only my choices.</pre>
+<p>Replace the description with your own rules. The guide <em>Index the Game Systems</em> asks the agent to trace a session from one choice to the next. Keep rules together when they answer the same question, and split systems where one hands a result to another. You can request a whole-game overview, one system, a subset, or all of them. Unselected systems stay in the index so other pages can cite their rules by ID.</p>
+<p>In the catalog's harbor example, assembly is assumed to be instant. At 4 planks per hour, four hours produce 16 planks, enough for only two boats. Raising the mill to 6 planks per hour produces 24 planks, enough for three boats. The index reveals the shortfall before any full design page exists.</p>
+
+<h2 id="search">3. Search the maps catalog</h2>
+<p>The search script ranks rows with BM25 across every text column and returns up to three matches by default. Run these from a clone of the repository, or let the agent locate the installed script next to its <code>SKILL.md</code>:</p>
+<pre>python3 skills/game-product-design/scripts/search.py --domain maps --list
+python3 skills/game-product-design/scripts/search.py "index the game systems" --domain maps -n 1 --full
+python3 skills/game-product-design/scripts/search.py "anatomy of a game one-pager" --domain maps -n 1 --full
+python3 skills/game-product-design/scripts/search.py "branching timeline progression" --domain maps -n 1 --full</pre>
+<p>For maps, the default output shows a summary and a common mistake. Add <code>--full</code> to get the layout, filling-in instructions, questions to investigate, the guide's ready-made prompt and common mistake. Keep <code>--domain maps</code> on the command; otherwise the script auto-detects a domain.</p>
+<p>Each row separates the original guide from AI Kit's added synthesis.</p>
+
+<h2 id="draw">4. Draw one page for one decision</h2>
+<p>Once you choose a system, ask the agent to follow <em>Anatomy of a Game One-Pager</em>:</p>
+<table>
+<tr><th>Part</th><th>What to include</th></tr>
+<tr><td>Reader and date</td><td>One reader, such as a level designer or tester, plus the date and version</td></tr>
+<tr><td>Question</td><td>A precise question the drawing can answer, such as "Can the fleet deliver three boats by hour 4?"</td></tr>
+<tr><td>Drawing</td><td>A diagram with only the labels needed to check the answer</td></tr>
+<tr><td>Comparison</td><td>Two cases that differ in one input, such as 4 versus 6 planks per hour</td></tr>
+<tr><td>Decision</td><td>One sentence naming the problem and proposing a change to test</td></tr>
+</table>
+<p>If you are mapping progression instead, the catalog suggests a branching timeline. Label elapsed time, connect each unlock to its system ID, draw prerequisite arrows only where a dependency exists, and verify estimated times in playtests.</p>
+
+<h2 id="review">5. Review the page without explaining it</h2>
+<p>The final guide, <em>Test the Page Without Narrating It</em>, can be used in a fresh agent session in which you provide only the finished page:</p>
+<pre class="prompt">Read only this page. Answer [question] step by step.
+Cite the label or arrow for each step. Stop at the first
+missing rule. Separate drawing fixes from gameplay changes.</pre>
+<p>Repeat the test with a person who has not seen the page, and stay quiet while they read. A missing label or arrow is a drawing fix. An impossible rule, such as a key placed behind the lock it opens, requires a gameplay change. Check that IDs and values match across linked pages, date the revision, and test again with a fresh reader.</p>
+
+<h2>Checklist</h2>
+<ul>
+<li>Every system has an ID, an owner for each rule, inputs and outputs.</li>
+<li>The agent waited for your selection before drafting pages.</li>
+<li>Each page has one reader, one question, two comparison cases and one decision.</li>
+<li>Every unlock or objective has its prerequisites, and linked pages agree.</li>
+<li>A fresh reader can answer the page's question without your explanation.</li>
+<li>The revised page carries a new date and version.</li>
+</ul>
+<p><a class="cta" href="../">Explore all six design domains</a></p>
+</main>
+<footer>MIT licensed · Maintained by <a href="https://ai-kit.net">AI Kit LLC</a> · <a href="https://x.com/TonyAtAIKit">@TonyAtAIKit</a></footer>
+</div></body></html>
