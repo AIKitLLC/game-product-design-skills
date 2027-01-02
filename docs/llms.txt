@@ -27,6 +27,7 @@ Use it when designing or reviewing game loops, retention, progression, economies
 - [Why AI-built games look cheap: 12 fixes](https://aikitllc.github.io/game-product-design-skills/ai-game-looks-cheap-fix/)
 - [Add game mechanics to a product with an AI agent](https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/)
 - [Prompt realistic 3D game assets with an AI agent](https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/)
+- [Product psychology principles for AI-built apps](https://aikitllc.github.io/game-product-design-skills/product-psychology-ai-agent/)
 
 ## Optional
 

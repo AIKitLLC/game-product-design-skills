@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Psychology Principles for AI-Built Apps: A Checklist for Your Coding Agent | AI Kit</title>
+<meta name="description" content="A checklist of 20 product psychology principles for reviewing an AI-built app with your coding agent, each with what to check and the ethical limit to respect.">
+<link rel="canonical" href="https://aikitllc.github.io/game-product-design-skills/product-psychology-ai-agent/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Product psychology principles for AI-built apps: a checklist for your coding agent">
+<meta property="og:description" content="A checklist of 20 product psychology principles for reviewing an AI-built app with your coding agent, each with what to check and the ethical limit to respect.">
+<meta property="og:url" content="https://aikitllc.github.io/game-product-design-skills/product-psychology-ai-agent/">
+<meta property="og:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TonyAtAIKit">
+<meta name="twitter:title" content="Product psychology principles for AI-built apps: a checklist for your coding agent">
+<meta name="twitter:description" content="A checklist of 20 product psychology principles for reviewing an AI-built app with your coding agent, each with what to check and the ethical limit to respect.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<style>
+:root{--bg:#f3efe6;--ink:#1f2421;--mute:#5a5f5a;--line:#d9d3c5;--accent:#b4532a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Helvetica,Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:40px 24px 64px}
+nav{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}nav a{color:var(--mute)}
+h1{font-size:40px;line-height:1.15;margin:48px 0 14px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--mute);max-width:680px}
+pre{background:#1f2421;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow:auto;font-size:15px}
+.cta{display:inline-block;margin:8px 0 28px;padding:12px 22px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+img{width:100%;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}a{color:var(--accent)}
+h2{margin-top:44px;font-size:24px}footer{margin-top:56px;font-size:14px;color:var(--mute)}
+pre.prompt{white-space:pre-wrap}li{margin:6px 0}code{font-size:.92em;overflow-wrap:anywhere}@media(max-width:560px){h1{font-size:32px}.w{padding:28px 16px 48px}table{font-size:14px}th,td{padding:8px 4px}}
+.ex{color:var(--mute);font-size:13px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Product psychology principles for AI-built apps: a checklist for your coding agent",
+  "description": "A checklist of 20 product psychology principles for reviewing an AI-built app with your coding agent, each with what to check and the ethical limit to respect.",
+  "url": "https://aikitllc.github.io/game-product-design-skills/product-psychology-ai-agent/",
+  "inLanguage": "en",
+  "image": "https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png",
+  "datePublished": "2027-01-02",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Kit LLC",
+    "url": "https://ai-kit.net"
+  },
+  "citation": "https://x.com/Abdraza33602160/status/2138402020180582413"
+}
+</script>
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+</head>
+<body><div class="w">
+<nav><strong>AI Kit</strong><span><a href="../">Game &amp; product design skills</a> · <a href="https://github.com/AIKitLLC/game-product-design-skills">GitHub</a> · <a href="https://ai-kit.net">ai-kit.net</a></span></nav>
+<main>
+<h1>Product psychology principles for AI-built apps: a checklist for your coding agent</h1>
+<p class="lede">Have your coding agent review one flow of your app against a defined checklist, and give it the limits along with the suggestions.</p>
+<p>This guide covers all 20 entries in the <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/data/product-psychology-principles.csv">product psychology catalog</a>, the <code>psychology</code> domain of the <code>game-product-design</code> skill. The catalog draws on a <a href="https://x.com/Abdraza33602160/status/2138402020180582413">post by Abdrazak (@Abdraza33602160)</a> and adds AI Kit's own application notes and guardrails. Use it as a design checklist, and skip any entry that does not fit the flow you are reviewing.</p>
+
+<h2 id="install">1. Install the skill</h2>
+<pre>npx skills add AIKitLLC/game-product-design-skills</pre>
+<p>The agent reads <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/MASTER-PROMPT.txt"><code>MASTER-PROMPT.txt</code></a> first, then searches the matching catalog before designing. The search script uses only the Python 3 standard library.</p>
+
+<h2 id="search">2. Search the psychology catalog</h2>
+<p>Run these from the root of a clone of the repository:</p>
+<pre>python3 skills/game-product-design/scripts/search.py --domain psychology --list
+python3 skills/game-product-design/scripts/search.py "onboarding checklist" --domain psychology -n 1 --full</pre>
+<p>The search returns <strong>The Zeigarnik Effect</strong>. Add <code>--full</code> to see every column: product applications, UI/UX hints, ethical guardrail, common mistake and source.</p>
+
+<h2 id="first-use">3. Check the first visit</h2>
+<p>Start where a new user starts. Look at what they receive before you ask for an account, personal details or payment.</p>
+<table>
+<tr><th>Principle</th><th>Checklist</th></tr>
+<tr id="foot-in-the-door"><td><strong>The Foot-in-the-Door</strong><br><span class="ex">Example: ChatGPT</span></td><td>Make step one tiny and available without signup. Ask for email after value. Ask for payment after habit. Keep each ask the natural next step. Do not put card, phone, and company size on screen one.<br><strong>Limit:</strong> Do not ask for a credit card, phone number, and company size before proving the product works. Each later ask must stay optional and consistent with the value already given. Do not sneak a paid upgrade into the first tiny yes.</td></tr>
+<tr id="reciprocity"><td><strong>Reciprocity</strong><br><span class="ex">Example: HubSpot</span></td><td>Deliver value ungated. Make the free result genuinely useful. Ask right after the win. Keep the signup optional and placed under the result.<br><strong>Limit:</strong> Do not gate a weak PDF behind a long form. The free result must be useful even if the person never buys. Do not disguise a sales trap as a gift.</td></tr>
+<tr id="endowment-effect"><td><strong>The Endowment Effect</strong><br><span class="ex">Example: Notion</span></td><td>Use possessive copy such as Your workspace. Ask for light input early. Pre-populate two starter items the user can edit. Let ownership happen before the paywall.<br><strong>Limit:</strong> Do not ask for a credit card before the user has created anything. Do not hold a user's own work hostage after they personalize it. Reverse trials must disclose what happens when the trial ends.</td></tr>
+<tr id="ikea-effect"><td><strong>The IKEA Effect</strong><br><span class="ex">Example: Figma</span></td><td>Start with starter kits. Keep the first success under two minutes. Let users tweak tone, layout, or rules. Show a live preview before save. Do not lock the first output.<br><strong>Limit:</strong> Do not make setup feel like homework. If assembly fails or takes 20 minutes, attachment flips into frustration. Do not require unpaid labor before the product is usable.</td></tr>
+<tr id="zeigarnik-effect"><td><strong>The Zeigarnik Effect</strong><br><span class="ex">Example: LinkedIn</span></td><td>Start past zero. Show exact remaining work. Keep the checklist visible until finish or dismiss. Highlight one next action. Stop adding new required steps after the promised finish.<br><strong>Limit:</strong> Do not make checklists endless. If five steps finish and five more appear, people feel tricked. Progress shown must be real remaining work. Do not invent a last step to keep an open loop alive.</td></tr>
+<tr id="goal-gradient-effect"><td><strong>The Goal-Gradient Effect</strong><br><span class="ex">Example: Starbucks</span></td><td>Grant endowed progress and start at 20%, never 0%, when the join step is real. Show distance shrinking. Celebrate milestones. Update the bar live after each action.<br><strong>Limit:</strong> Do not fake progress the user did not earn, and do not set the first reward so far away that the bar barely moves. Endowed progress must match a real join or completed step.</td></tr>
+</table>
+
+<h2 id="clarity">4. Check each screen for clarity</h2>
+<p>Review the main actions, the options and the defaults on every screen in the flow.</p>
+<table>
+<tr><th>Principle</th><th>Checklist</th></tr>
+<tr id="hicks-law"><td><strong>Hick's Law</strong><br><span class="ex">Example: Google</span></td><td>Pick one primary CTA per screen. Hide secondary actions in a menu. Break big forms into one question per step. Keep essential navigation reachable. Do not hide controls just to look minimal.<br><strong>Limit:</strong> Do not hide essential navigation, pricing, cancel, or safety controls to fake simplicity. One primary action is allowed; missing controls are not. Do not use a single CTA to trap people in a flow they cannot leave.</td></tr>
+<tr id="progressive-disclosure"><td><strong>Progressive Disclosure</strong><br><span class="ex">Example: Stripe</span></td><td>Lead with the 80% path. Show three essential inputs first. Collapse power features under Advanced. Reveal extra options in context after a relevant toggle. Keep core controls visible.<br><strong>Limit:</strong> Do not bury critical settings, cancel, pricing, or safety controls three menus deep. Progressive disclosure hides rare controls, never core ones.</td></tr>
+<tr id="paradox-of-choice"><td><strong>The Paradox of Choice</strong><br><span class="ex">Example: Spotify</span></td><td>Cap visible choices at 3-4. Highlight a top pick. Label who each option is for. Keep Browse all available. Personalize with one quick question when useful.<br><strong>Limit:</strong> Do not remove choice completely so users feel boxed in. Curate the front door and keep the library behind it. Recommendations must not hide the rest of the catalog.</td></tr>
+<tr id="von-restorff-effect"><td><strong>The Von Restorff Effect</strong><br><span class="ex">Example: Linear</span></td><td>Reserve one accent color for the primary action. Keep neighbors quiet. Highlight one thing per view. Use neutral secondary buttons and cards.<br><strong>Limit:</strong> Do not make every badge, banner, and button scream for attention. Do not use a lone accent to disguise a paid trap as the only visible action while hiding a free or cancel path.</td></tr>
+<tr id="cognitive-fluency"><td><strong>Cognitive Fluency</strong><br><span class="ex">Example: Apple Pay</span></td><td>Cut jargon. Write buttons and pricing at a sixth-grade reading level. Use generous whitespace. Match familiar patterns. Keep checkout notices short and plain.<br><strong>Limit:</strong> Do not hide recurring charges, cancel rules, or fees inside dense legal wording on the buy screen. Plain language must still tell the truth. Do not use clever labels that obscure cost or renewal.</td></tr>
+<tr id="default-bias"><td><strong>Default Bias</strong><br><span class="ex">Example: Calendly</span></td><td>Pre-pick the 80% helpful choice. Make override a single click. Keep every toggle reversible. Align defaults with user benefit.<br><strong>Limit:</strong> Do not pre-check paid add-ons or marketing spam boxes. Defaults should protect users, not trap them. Dark defaults earn chargebacks and churn.</td></tr>
+</table>
+
+<h2 id="pricing">5. Check pricing, proof and offers</h2>
+<p>Every claim in this part of the review needs to match what the product actually offers.</p>
+<table>
+<tr><th>Principle</th><th>Checklist</th></tr>
+<tr id="price-anchoring"><td><strong>Price Anchoring</strong><br><span class="ex">Example: Apple</span></td><td>Order highest to lowest, or place a credible Enterprise anchor beside Pro. Compare the standard price with a real alternative cost. Keep the high tier realistic. Never show a strikethrough price that was never charged.<br><strong>Limit:</strong> Do not invent fake strikethrough prices or a fake $9,999 slash. The anchor must be a real tier or a real alternative cost. Buyers spot inflated anchors immediately.</td></tr>
+<tr id="decoy-effect"><td><strong>The Decoy Effect</strong><br><span class="ex">Example: The Economist</span></td><td>Design around one target plan. Price the narrower decoy close to the target. Make the extra value visible in two seconds. Mark the recommended plan. Keep the three tiers easy to compare.<br><strong>Limit:</strong> Do not hide limits or make the three tiers confusingly similar. The decoy may be a real narrower offer, not a fake plan that cannot be bought. Buyers must be able to compare without a spreadsheet.</td></tr>
+<tr id="framing-effect"><td><strong>The Framing Effect</strong><br><span class="ex">Example: Dropbox</span></td><td>Translate percentages into concrete units such as 2 months free. Frame bullets around outcomes. Test positive versus loss wording. Keep the math identical to the real offer.<br><strong>Limit:</strong> Do not bend the truth to make a weak offer sound bigger. Framing must clarify real value. 2 months free must equal the real discount, not a larger claim.</td></tr>
+<tr id="social-proof"><td><strong>Social Proof</strong><br><span class="ex">Example: Airbnb</span></td><td>Put proof next to the CTA. Use specific numbers. Match the buyer with a quote from the same role or goal. Show verified counts and an average rating. Keep the strip compact.<br><strong>Limit:</strong> Do not show fake reviews, stock testimonials, or first-name-only quotes. Fake proof destroys trust faster than no proof. Counts and ratings must be real.</td></tr>
+<tr id="scarcity-urgency"><td><strong>Scarcity &amp; Urgency</strong><br><span class="ex">Example: Booking.com</span></td><td>Tie scarcity to live inventory or a real deadline. Place remaining spots beside the button. Honor the limit with close or waitlist at zero. Pull the count from the real database.<br><strong>Limit:</strong> Do not use fake evergreen timers that reset on refresh. Scarcity must be real. When spots hit zero, actually close the offer or start a waitlist. Do not invent remaining counts.</td></tr>
+</table>
+
+<h2 id="endings">6. Check waits, reminders and endings</h2>
+<p>Review loading states, reminders and the last screen of each flow, including cancellation.</p>
+<table>
+<tr><th>Principle</th><th>Checklist</th></tr>
+<tr id="labor-illusion"><td><strong>The Labor Illusion</strong><br><span class="ex">Example: Kayak</span></td><td>Narrate real work. Keep visible effort around 2-4 seconds. Use concrete verbs. Show checkmarks as each real stage finishes. Do not delay ordinary actions.<br><strong>Limit:</strong> Do not add fake delays or fake steps. Visible effort must match real work. Use it only for high-stakes results, not for opening a tab.</td></tr>
+<tr id="loss-aversion"><td><strong>Loss Aversion</strong><br><span class="ex">Example: Duolingo</span></td><td>Give something first: a streak, a trial, or saved progress. Remind before expiry. Show what they will lose. Offer a one-click safety net. Keep the reminder tied to real progress.<br><strong>Limit:</strong> Do not threaten fake urgency or harsh penalties. Loss framing may protect real effort the user already built. Do not invent a streak, trial, or perk just to scare a return. Do not target minors with loss-based pressure.</td></tr>
+<tr id="peak-end-rule"><td><strong>The Peak-End Rule</strong><br><span class="ex">Example: Uber</span></td><td>Polish the aha moment. End flows with clear confirmation and one next action. Smooth errors and waiting screens. Do not leave cancellation, receipts, and error pages ugly.<br><strong>Limit:</strong> Do not polish only the start while making cancel, refund, or error exits abrupt and hard to finish. The ending includes leaving. Do not use a celebration screen to hide a charge or a renewal.</td></tr>
+</table>
+
+<h2 id="review">7. Ask the agent for a review before any changes</h2>
+<p>Copy this prompt and replace the text in brackets. Reviewing the agent's findings first lets you decide which changes are worth making.</p>
+<pre class="prompt">Use the game-product-design skill and its psychology catalog.
+Review [flow or screens] in my app against these 20 principles:
+Hick's Law, Loss Aversion, The Zeigarnik Effect, Price Anchoring,
+The Decoy Effect, Social Proof, The Endowment Effect, Progressive Disclosure,
+The Peak-End Rule, The Paradox of Choice, The Framing Effect,
+The Labor Illusion, The IKEA Effect, The Von Restorff Effect, Default Bias,
+Reciprocity, The Goal-Gradient Effect, Cognitive Fluency, Scarcity &amp; Urgency,
+The Foot-in-the-Door.
+Read the full entry for each relevant principle, including its Ethical Guardrail.
+For each one, report pass, needs change, or not applicable.
+Point to the screen or file behind your finding and propose a specific change.
+Do not invent reviews, counts, prices, deadlines or progress.
+Wait for my approval before editing code.</pre>
+<p>Approve only the changes that suit your product. After the agent makes them, have it walk the same flow again and update the review.</p>
+<p><a class="cta" href="https://github.com/AIKitLLC/game-product-design-skills">Get the skill on GitHub</a></p>
+<p>Related guide: <a href="../gamify-product-ai-agent/">How to add game mechanics to a product (SaaS/app) with an AI coding agent</a>.</p>
+</main>
+<footer>Source for the product psychology catalog: <a href="https://x.com/Abdraza33602160/status/2138402020180582413">Abdrazak (@Abdraza33602160)</a>. MIT license. <a href="https://ai-kit.net">ai-kit.net</a></footer>
+</div></body>
+</html>
