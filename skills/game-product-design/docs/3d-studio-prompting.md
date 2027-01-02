@@ -22,6 +22,7 @@ Companion catalogs:
 - [Game Economy Mechanics](game-economy-mechanics.md), searched with `--domain economy`
 - [Game Polish / Premium Feel](game-polish-feel.md), searched with `--domain polish`
 - [Game Design Maps](game-design-maps.md), searched with `--domain maps`
+- [Garment & Cloth Simulation Pipeline](garment-cloth-pipeline.md), searched with `--domain garment`
 
 ## Search
 

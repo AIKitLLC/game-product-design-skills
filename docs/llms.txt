@@ -1,8 +1,8 @@
 # Game & Product Design Skills (AI Kit Edition)
 
-> Agent skill for Claude Code, Codex, Cursor and other agents that read SKILL.md: 20 product and game tactics, 20 product psychology principles, 10 game economy mechanics, 12 polish and game-feel tricks, 19 one-page game design maps, a 12-entry realistic 3D prompting roadmap, and one master prompt. MIT. Install: `npx skills add AIKitLLC/game-product-design-skills`
+> Agent skill for Claude Code, Codex, Cursor and other agents that read SKILL.md: 20 product and game tactics, 20 product psychology principles, 10 game economy mechanics, 12 polish and game-feel tricks, 19 one-page game design maps, a 12-entry realistic 3D prompting roadmap, a 18-entry garment and cloth simulation pipeline, and one master prompt. MIT. Install: `npx skills add AIKitLLC/game-product-design-skills`
 
-Use it when designing or reviewing game loops, retention, progression, economies, credits or pricing, onboarding, rewards, game feel, UI polish, or realistic 3D scenes. It extends UI UX Pro Max by Next Level Builder (MIT).
+Use it when designing or reviewing game loops, retention, progression, economies, credits or pricing, onboarding, rewards, game feel, UI polish, realistic 3D scenes, or garment and cloth simulation. It extends UI UX Pro Max by Next Level Builder (MIT).
 
 ## Skill
 
@@ -18,6 +18,7 @@ Use it when designing or reviewing game loops, retention, progression, economies
 - [Polish and game feel](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-polish-feel.md)
 - [One-page game design maps](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-design-maps.md)
 - [Realistic 3D studio prompting](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/3d-studio-prompting.md)
+- [Garment and cloth simulation pipeline](https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/garment-cloth-pipeline.md)
 
 ## Guides
 

@@ -34,6 +34,7 @@ Styles, palettes, font pairings, product-type reasoning, landing patterns, UX gu
   - *Render → Look → Critique → Fix Loop:* Wire Playwright WebGPU + FFmpeg on one deterministic clock `t` (plus 120 Hz replay for games). Capture 6 timestamps (`0, 5, 12, 20, 30, 40s`) to `/proof/<pass>/`; enforce **wireframe → clay sign-off → final**; check in at 15–20m blockout + pre-export 4K; hunt CG tells (floating objects, tiling, razor edges, uniform roughness, missing second bounce, scale drift), fix top 5, compare identical `t`, roll back regressions, ship measured 1080p FPS + `ffprobe`-verified MP4.
   - *Scale, Camera & Light:* True meters (`+Y` up, `+Z` front, `y=0`, no float/intersect); eye height `1.6 m` with dark close foreground; prove bounce light via fixed-exposure floor color swap; validate one room 360° first.
   - *Key Prompt Template:* Use the location-scout brief and the render, look, critique, fix loop above. The exact prompt text is in the original @0xMovez article: https://x.com/0xMovez/status/2133949526553567667
+- **Garment & Cloth Simulation Pipeline (`garment`, 18 entries, @Jackmudr, @bachxth, NeDO projects):** For dressed characters, virtual try-on and cloth shots, work in stages that each leave a checkable output: (1) read the reference for silhouette, pattern pieces, seams and fabric; (2) generate an editable garment mesh with seams from a re-runnable Blender Python script; (3) fit it to the rigged character with a closed collision proxy, pins and a small clearance gap, and drive trims from a simpler simulation proxy; (4) build PBR fabric materials and set stretch, bend, friction, density and damping from the same fabric choice; (5) solve with an existing open solver such as **NeDO** (Apache-2.0, ~114k-parameter learned optimizer) instead of writing one, with self-collision for layered cloth; (6) preview low-res and short first, run preflight mesh checks, then bake to PC2, Alembic or USD and verify the engine import. Give agents scriptable APIs with JSON reports, keep heavy solvers in a separate worker environment, load weights as checksum-verified non-executable files, and pick CUDA, Metal, CPU or approved cloud GPU by hardware. Prove each stage ran with screenshots or logs; never pass off preset animation as simulation. Do not vendor GPL add-on code into MIT projects. Search: `python3 $S "cloth penetration" --domain garment`.
 
 ### L1.5 Game Design (`tactics`, `economy`, `polish`, `maps`)
 
@@ -106,7 +107,7 @@ Styles, palettes, font pairings, product-type reasoning, landing patterns, UX gu
 
 ## 4. Search Commands (When Installed)
 
-Search the six catalogs in this skill before designing:
+Search the seven catalogs in this skill before designing:
 
 ```bash
 S=skills/game-product-design/scripts/search.py   # installed path varies by agent; see SKILL.md
@@ -116,6 +117,7 @@ python3 $S "currency inflation" --domain economy
 python3 $S "purple gradient cheap" --domain polish
 python3 $S "progression map" --domain maps
 python3 $S "lighting materials" --domain 3d --json
+python3 $S "cloth simulation on character" --domain garment
 ```
 
 ## 5. Ethical Guardrails & Accessibility Non-Negotiables

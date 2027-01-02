@@ -2,7 +2,7 @@
 """Search the Game & Product Design Skills (AI Kit Edition) catalogs.
 
 Usage:
-  python3 search.py "<query>" [--domain tactics|psychology|economy|polish|maps|3d] [-n 3] [--json] [--full]
+  python3 search.py "<query>" [--domain tactics|psychology|economy|polish|maps|3d|garment] [-n 3] [--json] [--full]
   python3 search.py --list-domains [--json]
   python3 search.py --domain polish --list
 
@@ -26,6 +26,7 @@ DOMAINS = {
     "polish": ("game-polish-feel.csv", "Game Polish & Feel", "Trick Name", "game-design"),
     "maps": ("game-design-maps.csv", "Game Design Maps", "Map Name", "game-design"),
     "3d": ("realistic-3d-prompting.csv", "Realistic 3D Studio Prompting", "Step Name", "motion-3d"),
+    "garment": ("garment-cloth-pipeline.csv", "Garment & Cloth Simulation Pipeline", "Step Name", "motion-3d"),
 }
 SUMMARY_COLS = ["Slide Summary", "Guide Summary", "What It Does", "Keywords"]
 

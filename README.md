@@ -1,6 +1,6 @@
 # Game & Product Design Skills (AI Kit Edition)
 
-Design intelligence for AI coding agents that covers what happens **after** the layout looks fine: why players come back, how an economy stays balanced, how a game or app feels finished, how to map systems on one page, and how to prompt realistic 3D scenes.
+Design intelligence for AI coding agents that covers what happens **after** the layout looks fine: why players come back, how an economy stays balanced, how a game or app feels finished, how to map systems on one page, how to prompt realistic 3D scenes, and how to take a garment from a reference image to simulated cloth.
 
 An extension of [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) by Next Level Builder (MIT), maintained by [AI Kit LLC](https://ai-kit.net).
 
@@ -18,6 +18,7 @@ An extension of [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-ma
 | [`polish`](skills/game-product-design/docs/game-polish-feel.md) | 12 | How to remove the cheap AI look and add game feel | @leolee_log |
 | [`maps`](skills/game-product-design/docs/game-design-maps.md) | 19 | How to map systems, progression, loops and resources on one page | @1DavidNorman |
 | [`3d`](skills/game-product-design/docs/3d-studio-prompting.md) | 12 | How to prompt realistic 3D scenes and critique CG giveaways | @0xMovez |
+| [`garment`](skills/game-product-design/docs/garment-cloth-pipeline.md) | 18 | How to go from a garment reference to fitted, simulated and cached cloth on a character | @Jackmudr, @bachxth, NeDO projects |
 
 Every row keeps the source framing and adds AI Kit's synthesis: product application, UI/UX hints, how to build, common mistake and ethical guardrail. Full credits are in [NOTICE.md](NOTICE.md).
 
@@ -39,13 +40,14 @@ python3 skills/game-product-design/scripts/search.py "daily streak reward" --dom
 python3 skills/game-product-design/scripts/search.py "currency inflation" --domain economy
 python3 skills/game-product-design/scripts/search.py "looks cheap" --domain polish --full
 python3 skills/game-product-design/scripts/search.py "progression map" --domain maps --json
+python3 skills/game-product-design/scripts/search.py "cloth simulation fabric" --domain garment
 ```
 
 Python 3 standard library only. If `--domain` is omitted, the best-matching domain is detected.
 
 ## Taxonomy
 
-Six domains across three categories and the master prompt's workflow stages. See [docs/SKILL-TAXONOMY.md](docs/SKILL-TAXONOMY.md).
+Seven domains across three categories and the master prompt's workflow stages. See [docs/SKILL-TAXONOMY.md](docs/SKILL-TAXONOMY.md).
 
 ## Use it with UI UX Pro Max
 
