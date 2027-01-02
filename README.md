@@ -32,6 +32,14 @@ Or copy the master prompt into your system prompt or custom instructions, with n
 
 - [MASTER-PROMPT.txt](MASTER-PROMPT.txt)
 
+## Guides
+
+Step-by-step pages, each with prompts you can paste into your coding agent:
+
+- [Why AI-built games look cheap, and 12 prompts to fix it](https://aikitllc.github.io/game-product-design-skills/ai-game-looks-cheap-fix/) (polish)
+- [How to balance a game economy with an AI coding agent](https://aikitllc.github.io/game-product-design-skills/balance-game-economy-ai-agent/) (economy)
+- [How to map your game on one page with an AI coding agent](https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/) (maps)
+
 ## Search
 
 ```bash
