@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why AI-Built Games Look Cheap, and 12 Prompts to Fix It | AI Kit</title>
+<meta name="description" content="12 polish fixes for games built with AI coding agents: one style, no purple gradient, buttons with weight, sound first, real fonts and more, each with a ready-to-paste prompt.">
+<link rel="canonical" href="https://aikitllc.github.io/game-product-design-skills/ai-game-looks-cheap-fix/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why AI-Built Games Look Cheap, and 12 Prompts to Fix It">
+<meta property="og:description" content="12 polish fixes for games built with AI coding agents: one style, no purple gradient, buttons with weight, sound first, real fonts and more, each with a ready-to-paste prompt.">
+<meta property="og:url" content="https://aikitllc.github.io/game-product-design-skills/ai-game-looks-cheap-fix/">
+<meta property="og:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TonyAtAIKit">
+<meta name="twitter:title" content="Why AI-Built Games Look Cheap, and 12 Prompts to Fix It">
+<meta name="twitter:description" content="12 polish fixes for games built with AI coding agents: one style, no purple gradient, buttons with weight, sound first, real fonts and more, each with a ready-to-paste prompt.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<style>
+:root{--bg:#f3efe6;--ink:#1f2421;--mute:#5a5f5a;--line:#d9d3c5;--accent:#b4532a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Helvetica,Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:40px 24px 64px}
+nav{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}nav a{color:var(--mute)}
+h1{font-size:40px;line-height:1.15;margin:48px 0 14px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--mute);max-width:680px}
+pre{background:#1f2421;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow:auto;font-size:15px}
+.cta{display:inline-block;margin:8px 0 28px;padding:12px 22px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+img{width:100%;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}a{color:var(--accent)}
+h2{margin-top:44px;font-size:24px}footer{margin-top:56px;font-size:14px;color:var(--mute)}
+pre.prompt{white-space:pre-wrap}li{margin:6px 0}code{font-size:.92em;overflow-wrap:anywhere}@media(max-width:560px){h1{font-size:32px}.w{padding:28px 16px 48px}table{font-size:14px}th,td{padding:8px 4px}}
+h3{margin-top:32px;font-size:19px}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why AI-Built Games Look Cheap, and 12 Prompts to Fix It",
+  "description": "12 polish fixes for games built with AI coding agents: one style, no purple gradient, buttons with weight, sound first, real fonts and more, each with a ready-to-paste prompt.",
+  "url": "https://aikitllc.github.io/game-product-design-skills/ai-game-looks-cheap-fix/",
+  "inLanguage": "en",
+  "image": "https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png",
+  "datePublished": "2027-01-02",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Kit LLC",
+    "url": "https://ai-kit.net"
+  }
+}
+</script>
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+</head>
+<body><div class="w">
+<nav><strong>AI Kit</strong><span><a href="../">Game &amp; product design skills</a> · <a href="https://github.com/AIKitLLC/game-product-design-skills">GitHub</a> · <a href="https://ai-kit.net">ai-kit.net</a></span></nav>
+<main>
+<h1>Why AI-built games look cheap, and 12 prompts to fix it</h1>
+<p class="lede">Players can spot an AI-made game in a second: mixed styles, a purple glow, silent buttons, default fonts. These 12 fixes each come with a prompt you can paste into your coding agent.</p>
+<p>They come from the <code>polish</code> domain of the <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/game-polish-feel.md">game-product-design skill</a>, which transcribes the slide series <em>Why AI Games Look Cheap</em> by <a href="https://x.com/leolee_log/status/2138579163963633759">@leolee_log</a> and adds implementation recipes for CSS, Web Audio and game engines, plus notes on using each trick in web and app UIs.</p>
+<pre>npx skills add AIKitLLC/game-product-design-skills
+python3 skills/game-product-design/scripts/search.py "looks cheap purple gradient" --domain polish -n 2</pre>
+<p><img src="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png" alt="Before and after: the same game screen with and without the polish fixes" loading="lazy"></p>
+<h2 id="tricks">The 12 fixes</h2>
+<h3 id="one-style-everywhere">1. One Style Everywhere</h3>
+<p>One beautiful screen proves nothing. If the menu, hero, and icons look borrowed from three games, players smell AI before they tap Play. <em>Seen in: Monument Valley; Alto's Odyssey; GRIS.</em></p>
+<pre class="prompt">Audit every screen against this style bible: [palette, line weight, radius, lighting]. Regenerate only the assets that break it. Show before/after thumbnails side by side; do not change gameplay.</pre>
+<p><strong>Common mistake:</strong> Chasing a prettier hero image each week. Every upgrade that ignores the set makes the game look cheaper.</p>
+<h3 id="kill-the-purple-gradient">2. Kill the Purple Gradient</h3>
+<p>Purple-to-blue glow is the default setting of every model. The second players see it, they stop seeing your game and start seeing the prompt. <em>Seen in: Into the Breach; Papers, Please; Mini Metro.</em></p>
+<pre class="prompt">Remove every purple-blue gradient, neon glow, and glassmorphism panel. Rebuild the UI in flat [colour A] and [colour B] with [accent] reserved for actions. Keep layout and text unchanged.</pre>
+<p><strong>Common mistake:</strong> Swapping purple for teal and calling it a rebrand. The glow is the tell, not the hue.</p>
+<h3 id="buttons-with-weight">3. Buttons With Weight</h3>
+<p>A button that does not move feels like a picture of a button. Weight is 120 milliseconds of squash, shadow, and sound. <em>Seen in: Balatro; Vampire Survivors; Threes!.</em></p>
+<pre class="prompt">Add press weight to every button: scale 0.94 on touch-down, shadow collapses, click plays within 80 ms, spring back with 4% overshoot. No button may change state silently.</pre>
+<p><strong>Common mistake:</strong> Animating the screen transition but not the tap. Players judge feel at the fingertip, not between menus.</p>
+<h3 id="sound-before-polish">4. Sound Before Polish</h3>
+<p>Muted, every AI game looks like a slideshow. Ten honest sounds will sell more quality than ten more generated backgrounds. <em>Seen in: Vampire Survivors; Suika Game; Peggle.</em></p>
+<pre class="prompt">List every player action with no sound. Add a short effect for each — tap, collect, hit, win, lose first — with ±5% pitch variation on repeats. Report any action still silent.</pre>
+<p><strong>Common mistake:</strong> Saving audio for the final week. By then every screen was tuned for a game nobody can hear.</p>
+<h3 id="real-fonts">5. Real Fonts</h3>
+<p>A default font is a confession. Players read it as unfinished before they press a single button. <em>Seen in: Hades; Persona 5; Slay the Spire.</em></p>
+<pre class="prompt">Replace every default font in this game. Pick one display font for titles and one readable font for UI. Set a strict size scale, embed the files, and list any screen still using a fallback.</pre>
+<p><strong>Common mistake:</strong> Five fonts on one screen. That is not personality, it is five unfinished decisions arguing.</p>
+<h3 id="empty-space">6. Empty Space</h3>
+<p>Cheap screens fear blank pixels. Premium screens leave room, so the eye knows where to land. <em>Seen in: Monument Valley; Alto's Odyssey; Gris.</em></p>
+<pre class="prompt">Audit every screen for empty space. Remove decoration that carries no information, enforce consistent margins, and leave one focal point per screen. Show before and after.</pre>
+<p><strong>Common mistake:</strong> Filling corners with badges and banners. Busy reads as desperate. Desperate reads as cheap.</p>
+<h3 id="one-hero-color">7. One Hero Color</h3>
+<p>AI reaches for the whole rainbow because it cannot choose. Pick one hero colour and make everything else support it. <em>Seen in: Mirror's Edge; Persona 5; Journey.</em></p>
+<pre class="prompt">Rebuild this game's palette around one hero colour using a 60/30/10 split. Reserve the hero for interactive and important elements only, remove competing gradients, and check every screen in grayscale.</pre>
+<p><strong>Common mistake:</strong> A different gradient on every panel. Gradients are where palettes go to avoid deciding.</p>
+<h3 id="shadows-ground-it">8. Shadows Ground It</h3>
+<p>Objects without contact shadows look pasted onto the scene. A shadow is how a thing proves it has weight and a place. <em>Seen in: Celeste; Super Mario 3D World; Hades.</em></p>
+<pre class="prompt">Add contact shadows under every character and object in this game. Scale and fade each shadow with jump height, keep one consistent light direction, and remove any drop shadows that contradict it.</pre>
+<p><strong>Common mistake:</strong> Drop shadows on text and panels, none under characters. The UI floats with confidence while the hero levitates by accident.</p>
+<h3 id="animate-the-reward">9. Animate the Reward</h3>
+<p>A reward that appears silently feels like a bug. A reward that flies, pops, and counts up feels earned — even when the number is exactly the same. <em>Seen in: Vampire Survivors; Candy Crush; Balatro.</em></p>
+<pre class="prompt">Animate every reward: fly currency to the counter, count the total up over 400 ms, add a scale pop and rising pitch. Never update a number silently.</pre>
+<p><strong>Common mistake:</strong> Polishing the menus while loot teleports. Players feel rewards, not settings screens.</p>
+<h3 id="teach-in-3-seconds">10. Teach in 3 Seconds</h3>
+<p>If the first action needs a paragraph, the tutorial has already failed. Show one verb, let the player do it, teach the next thing only after success. <em>Seen in: Crossy Road; Suika Game; Vampire Survivors.</em></p>
+<pre class="prompt">Redesign the first 3 seconds: one verb, a ghost-finger hint, no text walls, no failure state. Teach the second mechanic only after the first success.</pre>
+<p><strong>Common mistake:</strong> Five popups before the player moves once. They came to play, not to read.</p>
+<h3 id="cut-half-the-features">11. Cut Half the Features</h3>
+<p>AI adds features because adding is easy. Players remember one loop done well, not ten systems done halfway. Deletion is a design skill. <em>Seen in: Flappy Bird; Suika Game; Vampire Survivors.</em></p>
+<pre class="prompt">Audit my feature list against the core loop. Rank every feature by how much it feeds the loop, then cut the bottom half and explain each cut in one line.</pre>
+<p><strong>Common mistake:</strong> Keeping a feature because the AI already built it. Sunk code is not a reason.</p>
+<h3 id="strangers-playtest">12. Strangers Playtest</h3>
+<p>You cannot playtest your own game; you know where everything is. A stranger's confusion is the most honest data you will ever get. <em>Seen in: Portal; Hades; Celeste.</em></p>
+<pre class="prompt">Turn these playtest notes into fixes: group every stall and wrong tap, rank by frequency, and propose the smallest change that removes the top confusion.</pre>
+<p><strong>Common mistake:</strong> Testing on friends who praise you. Both hide the truth.</p>
+<h2 id="next">Run them in order</h2>
+<p>Start with what players notice first: one style, the palette and sound. Then fix feel (buttons, shadows, rewards), then scope (teach in 3 seconds, cut half the features), and finish with a stranger playtest. Add <code>--full</code> to a search to get the implementation recipe and web/app adaptation for any trick.</p>
+<p><a class="cta" href="https://github.com/AIKitLLC/game-product-design-skills">Get the skill on GitHub</a></p>
+<p>More guides: <a href="../one-page-game-design-ai-agent/">Map your game on one page</a> · <a href="../balance-game-economy-ai-agent/">Balance a game economy</a>.</p>
+</main>
+<footer>Slides and prompts: <a href="https://x.com/leolee_log/status/2138579163963633759">@leolee_log</a>, "Why AI Games Look Cheap". Synthesis by AI Kit LLC. MIT license. <a href="https://ai-kit.net">ai-kit.net</a></footer>
+</div></body>
+</html>
