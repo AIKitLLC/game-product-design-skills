@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Add Game Mechanics to a Product (SaaS/App) with an AI Coding Agent | AI Kit</title>
+<meta name="description" content="Use an AI coding agent and the game-product-design skill to turn game tactics into setup checklists, daily streaks and background tasks for a SaaS product or app, within each tactic's ethical guardrails.">
+<link rel="canonical" href="https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Add Game Mechanics to a Product (SaaS/App) with an AI Coding Agent">
+<meta property="og:description" content="Use an AI coding agent and the game-product-design skill to turn game tactics into setup checklists, daily streaks and background tasks for a SaaS product or app, within each tactic's ethical guardrails.">
+<meta property="og:url" content="https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/">
+<meta property="og:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TonyAtAIKit">
+<meta name="twitter:title" content="How to Add Game Mechanics to a Product (SaaS/App) with an AI Coding Agent">
+<meta name="twitter:description" content="Use an AI coding agent and the game-product-design skill to turn game tactics into setup checklists, daily streaks and background tasks for a SaaS product or app, within each tactic's ethical guardrails.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<style>
+:root{--bg:#f3efe6;--ink:#1f2421;--mute:#5a5f5a;--line:#d9d3c5;--accent:#b4532a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Helvetica,Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:40px 24px 64px}
+nav{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}nav a{color:var(--mute)}
+h1{font-size:40px;line-height:1.15;margin:48px 0 14px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--mute);max-width:680px}
+pre{background:#1f2421;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow:auto;font-size:15px}
+.cta{display:inline-block;margin:8px 0 28px;padding:12px 22px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+img{width:100%;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}a{color:var(--accent)}
+h2{margin-top:44px;font-size:24px}footer{margin-top:56px;font-size:14px;color:var(--mute)}
+pre.prompt{white-space:pre-wrap}li{margin:6px 0}code{font-size:.92em;overflow-wrap:anywhere}@media(max-width:560px){h1{font-size:32px}.w{padding:28px 16px 48px}table{font-size:14px}th,td{padding:8px 4px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Add Game Mechanics to a Product (SaaS/App) with an AI Coding Agent",
+  "description": "Use an AI coding agent and the game-product-design skill to turn game tactics into setup checklists, daily streaks and background tasks for a SaaS product or app, within each tactic's ethical guardrails.",
+  "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/",
+  "inLanguage": "en",
+  "image": "https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Kit LLC",
+    "url": "https://ai-kit.net"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Install the skill",
+      "text": "Install the game-product-design skill with npx skills add AIKitLLC/game-product-design-skills.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Start with one moment in your product",
+      "text": "Show the agent the part of the product where users stop, fail or leave, and ask it to propose tactics before writing code.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/#choose"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Search the tactics catalog",
+      "text": "Run the skill's search script with --domain tactics to find matching tactics and read their full entries.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/#search"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Compare the 20 tactics",
+      "text": "Compare each tactic's SaaS application with its ethical guardrail and choose one to implement.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/#tactics"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Build one tactic",
+      "text": "Give the agent the catalog requirements for the chosen tactic and ask it to implement only that tactic.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/#build"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Check the result against the guardrails",
+      "text": "Test the completed, failed and returning-user states and confirm the implementation follows the catalog's ethical guardrails.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/#review"
+    }
+  ]
+}
+</script>
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+</head>
+<body><div class="w">
+<nav><strong>AI Kit</strong><span><a href="../">Game &amp; product design skills</a> · <a href="https://github.com/AIKitLLC/game-product-design-skills">GitHub</a> · <a href="https://ai-kit.net">ai-kit.net</a></span></nav>
+<main>
+<h1>How to add game mechanics to a product (SaaS/app) with an AI coding agent</h1>
+<p class="lede">Pick one place where users stop, fail or leave your product. Then have the agent match it to a game tactic and write down the limits before it writes any code. This guide uses the <code>tactics</code> domain of the <code>game-product-design</code> skill.</p>
+<p>The skill's <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/docs/product-game-tactics.md">product and game tactics catalog</a> holds 20 tactics taken from mobile games such as Candy Crush Saga, Hay Day and Wordle. Some are meant to create urgency or guilt. Each row in the <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/data/product-game-tactics.csv">CSV</a> adds AI Kit's product applications and an ethical guardrail, so read both before adapting a tactic.</p>
+
+<h2 id="install">1. Install the skill</h2>
+<pre>npx skills add AIKitLLC/game-product-design-skills</pre>
+<p>The agent reads <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/MASTER-PROMPT.txt"><code>MASTER-PROMPT.txt</code></a> first, then searches the matching catalog before designing. The search script uses only the Python 3 standard library.</p>
+
+<h2 id="choose">2. Start with one moment in your product</h2>
+<p>Describe what the user is trying to do and what the product shows today. The bracketed text below is for you to replace.</p>
+<pre class="prompt">Use the game-product-design skill and its tactics catalog.
+Look at [the setup flow / daily review / failed form / report screen]
+in this codebase and describe what the user sees now.
+
+Search the catalog and propose two tactics that fit this moment.
+For each one, name the tactic, the user action it builds on,
+the application from the catalog and its ethical guardrail.
+Don't change any code yet; wait for my choice.</pre>
+
+<h2 id="search">3. Search the tactics catalog</h2>
+<p>Run these from the root of a clone of the repository:</p>
+<pre>python3 skills/game-product-design/scripts/search.py --domain tactics --list
+python3 skills/game-product-design/scripts/search.py "setup checklist" --domain tactics -n 1 --full
+python3 skills/game-product-design/scripts/search.py "daily streak" --domain tactics -n 1 --full
+python3 skills/game-product-design/scripts/search.py "come back later" --domain tactics -n 1</pre>
+<p>The first search returns The Empty Slot, the second The Daily Streak and the third Come Back Later. Add <code>--full</code> to see every column, including applications for SaaS, consumer apps, developer tools and content sites.</p>
+
+<h2 id="tactics">4. The 20 tactics, adapted to a product</h2>
+<table>
+<tr><th>Tactic and example game</th><th>SaaS application</th><th>Ethical guardrail</th></tr>
+<tr><td><strong>Risk and Reward</strong><br>Coin Master</td><td>Offer usage tiers such as 1x, 2x, and 3x export or generation credits, with the default remaining the smallest option.</td><td>Show the real cost before the action. Do not hide spend, odds, or remaining balance. Do not make the smallest option disappear. Do not target minors with escalating paid risk. A chosen higher stake must stay optional.</td></tr>
+<tr><td><strong>So Close</strong><br>Candy Crush Saga</td><td>On a failed import or incomplete setup, show 14 of 15 records processed and the one remaining error, and keep the draft on screen.</td><td>Never fake a near miss. Progress shown after failure must be the real remaining work. Do not invent a last-step gap to sell a rescue. Paid continues need a clear price, and they must not target minors.</td></tr>
+<tr><td><strong>The Surprise Reward</strong><br>Brawl Stars</td><td>After a completed milestone, reveal a bonus template or credit amount from published tiers.</td><td>Show the odds whenever a random reward is sold or earned. Never hide drop rates. Do not sell loot boxes to minors. Every open must give something. Do not use a fake climb that misstates the real result.</td></tr>
+<tr><td><strong>The Win Streak</strong><br>Royal Match</td><td>A streak of successful weekly reports can unlock a saved view or extra export, shown before a risky bulk action.</td><td>Do not make the product impossible without the streak. Do not use loss of earned boosters to pressure a paid continue. Show the reset honestly. Do not target minors with streak-loss monetization.</td></tr>
+<tr><td><strong>Stop Them Early</strong><br>Gardenscapes</td><td>A free plan can include a generous first-session quota, then a clear refill time for failed jobs only.</td><td>Do not cut off a first session before the user has experienced the product. Do not use fake wait timers. Paid skip-the-wait must show the real remaining time and must not target minors. Winning or succeeding should not consume the allowance if the design says only failure costs a try.</td></tr>
+<tr><td><strong>Come Back Later</strong><br>Hay Day</td><td>Let a user start a report, an import, or a digest that finishes while they are away, with short and long options.</td><td>Do not punish users for returning late. Do not expire completed work as a pressure tactic. Notifications must be optional, singular, and accurate. Do not use fake timers.</td></tr>
+<tr><td><strong>The Daily Streak</strong><br>Wordle (NYT Games)</td><td>A short daily review, inbox zero, or standup check can increment a visible streak and keep the best streak.</td><td>Do not trap users with a streak they cannot recover. Offer a fair second chance rather than using a broken long streak to force payment. Do not shame a missed day. Do not target minors with streak-loss pressure.</td></tr>
+<tr><td><strong>Revenge</strong><br>Monopoly GO</td><td>In a shared workspace, show who changed or blocked a teammate's item, and offer a direct reply rather than wiping their work.</td><td>Do not destroy a user's work. A scratch can invite a return; wiping progress drives people away. Do not use anger to push a purchase. Social attacks must be optional, blockable, and unsuitable as a pressure tactic against minors.</td></tr>
+<tr><td><strong>The Guaranteed Prize</strong><br>Genshin Impact</td><td>A random bonus credit or template can have a published guarantee after a fixed number of misses, with the counter saved.</td><td>Show the odds and the counter. Never reset a saved guarantee early. Do not hide rates so users assume the worst or keep paying. Paid random rewards with a guarantee must not target minors.</td></tr>
+<tr><td><strong>The Empty Slot</strong><br>Pokémon GO</td><td>A setup checklist or integration gallery can show completed, seen, and not-yet-started items, with a total found.</td><td>Do not make the last piece impossible. Hope has to be real. Do not hide the collection size. Do not sell an unreachable completion to minors or anyone else.</td></tr>
+<tr><td><strong>Gone Tomorrow</strong><br>Fortnite</td><td>A rotating template or office-hours slot can change on a real daily schedule, with the remaining time on the item.</td><td>No fake countdowns and no deceptive scarcity. If an item returns the next day, do not pretend it is gone forever. Do not invent urgency. Limited-time paid offers must not target minors.</td></tr>
+<tr><td><strong>The Prize Behind Glass</strong><br>Clash Royale</td><td>A usage season can show free benefits beside locked paid benefits that fill as the team works.</td><td>Do not hide what was earned. Do not empty the free row to force a purchase. Buying must unlock what was already earned, as shown. Do not use sunk progress to pressure minors into paying.</td></tr>
+<tr><td><strong>Instant Retry</strong><br>Geometry Dash</td><td>A failed form submit or preview should return to the same draft immediately, with the attempt count visible.</td><td>Do not place an ad or paywall after every failure. Instant retry must not trap users in a loop they cannot exit. Keep an accessible way to leave. Do not target minors with fail-state ads.</td></tr>
+<tr><td><strong>The Combo</strong><br>Fruit Ninja</td><td>Completing three related setup steps in one sitting can grant a clearly larger bonus than doing them one by one.</td><td>Do not punish safe play with hidden penalties. The combo bonus must be disclosed. Motion and sound need a reduced-motion and mute path. Do not use combo pressure to sell a paid rescue.</td></tr>
+<tr><td><strong>Pick One of Three</strong><br>Archero</td><td>After a milestone, pause and offer three workflow templates, keeping one.</td><td>Do not present a fake choice where one option is strictly dominant. Do not hide a paid option as if it were a free upgrade. The choice must be real and reversible only if the product says so.</td></tr>
+<tr><td><strong>Synergy</strong><br>Survivor.io</td><td>Two ordinary features, used together, can unlock a named combined workflow.</td><td>Do not hide a paid requirement inside a synergy. Discovery should come from use, not from a concealed purchase. Do not make the evolved result depend on a minor's spending.</td></tr>
+<tr><td><strong>Don't Let Them Down</strong><br>Clash of Clans</td><td>A weekly team goal can give each member two small tasks, show who has contributed, and share the result.</td><td>Do not punish the team so hard that people blame each other and leave. Do not expose a member's miss as humiliation. Shared goals must stay optional to join, and they must not pressure minors through social guilt.</td></tr>
+<tr><td><strong>The Name Above You</strong><br>Doodle Jump</td><td>Show the teammate or personal best just above the current result, inside the work view.</td><td>Do not fabricate nearby rivals. Scores must be real. Do not use unreachable top ranks as the only comparison. Social comparison must not shame users or target minors.</td></tr>
+<tr><td><strong>The Power Spike</strong><br>Subway Surfers</td><td>After a hard setup stretch, a short boost can temporarily remove friction, such as unlimited previews for a brief window.</td><td>Do not manufacture fake difficulty just to sell the relief. The boost must be rare, timed, and disclosed. Do not target minors with paid power spikes after artificial pressure.</td></tr>
+<tr><td><strong>The Guilt Trip</strong><br>My Talking Tom</td><td>A workspace health indicator can show a named project state that needs a short check-in, without threatening deletion.</td><td>Do not kill the pet or threaten irreversible loss to force a return. Guilt must stay mild and recoverable. Do not use a suffering character to pressure spending, and do not target minors with guilt-based monetization.</td></tr>
+</table>
+
+<h2 id="build">5. Build one tactic</h2>
+<p>Here are three prompts, each based on one catalog row. Choose the one that matches your product.</p>
+<p><strong>The Empty Slot</strong> shows a collection with its gaps. In a product, that collection can be the setup flow.</p>
+<pre class="prompt">Use the game-product-design skill. Search the tactics catalog
+for "setup checklist" with --full.
+Turn my setup flow into a checklist that separates completed,
+seen and not-yet-started items and shows the total.
+Show every item. Make sure the last item is still obtainable.</pre>
+<p><strong>The Daily Streak</strong> counts consecutive days around a small action. Keep the action short and give people a way back after a missed day.</p>
+<pre class="prompt">Use the game-product-design skill. Search the tactics catalog
+for "daily streak" with --full.
+Add a daily streak for my daily review: one short action per day.
+After each completion, show the current streak and the best streak.
+Offer a fair second chance before a long streak resets.
+Don't shame a missed day or make recovery require payment.</pre>
+<p><strong>Come Back Later</strong> lets the user start something that finishes while they are away.</p>
+<pre class="prompt">Use the game-product-design skill. Search the tactics catalog
+for "come back later" with --full.
+Let users start a report that finishes while they are away,
+with a short and a long option.
+When they return, show the ready result immediately.
+Send one optional notification when it is ready.
+Keep completed work available if the user returns late.</pre>
+
+<h2 id="review">6. Check the result against the guardrails</h2>
+<p>Try the feature as a new user, after a failure and after returning late. For a failing form, Instant Retry in the catalog returns the user to the same draft and shows the attempt count. Keep a way to leave that screen.</p>
+<pre class="prompt">Review the change you made against the full catalog entry
+for the tactic you used, including its common mistake
+and its ethical guardrail.
+
+Check the states for completion, failure and a late return.
+List each requirement, whether the code meets it, and the
+file or test that shows this. Flag anything you could not verify.</pre>
+<p>Across the catalog, progress and scores must be real, countdowns must reflect actual deadlines, and random rewards must show their odds.</p>
+
+<p><a class="cta" href="https://github.com/AIKitLLC/game-product-design-skills">Get the skill on GitHub</a></p>
+<p>Related guide: <a href="../balance-game-economy-ai-agent/">How to balance a game economy with an AI coding agent</a>.</p>
+</main>
+<footer>Source for the tactics catalog: <a href="https://x.com/jacobrodri_/status/2138278370404094235">Jacob Rodri (@jacobrodri_)</a>, "20 tactics from the world's most addictive mobile games". Product applications and guardrails by AI Kit LLC. MIT license. <a href="https://ai-kit.net">ai-kit.net</a></footer>
+</div></body>
+</html>
