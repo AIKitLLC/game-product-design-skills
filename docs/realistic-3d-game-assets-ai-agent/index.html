@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Prompt Realistic 3D Game Assets with an AI Coding Agent | AI Kit</title>
+<meta name="description" content="Use an AI coding agent and the game-product-design skill to prompt realistic 3D game assets: set up a render harness, describe the scene, check generated meshes, and compare each change at the same frame.">
+<link rel="canonical" href="https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Prompt Realistic 3D Game Assets with an AI Coding Agent">
+<meta property="og:description" content="Use an AI coding agent and the game-product-design skill to prompt realistic 3D game assets: set up a render harness, describe the scene, check generated meshes, and compare each change at the same frame.">
+<meta property="og:url" content="https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/">
+<meta property="og:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@TonyAtAIKit">
+<meta name="twitter:title" content="How to Prompt Realistic 3D Game Assets with an AI Coding Agent">
+<meta name="twitter:description" content="Use an AI coding agent and the game-product-design skill to prompt realistic 3D game assets: set up a render harness, describe the scene, check generated meshes, and compare each change at the same frame.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png">
+<style>
+:root{--bg:#f3efe6;--ink:#1f2421;--mute:#5a5f5a;--line:#d9d3c5;--accent:#b4532a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,Helvetica,Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:40px 24px 64px}
+nav{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}nav a{color:var(--mute)}
+h1{font-size:40px;line-height:1.15;margin:48px 0 14px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--mute);max-width:680px}
+pre{background:#1f2421;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow:auto;font-size:15px}
+.cta{display:inline-block;margin:8px 0 28px;padding:12px 22px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+img{width:100%;border-radius:12px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}a{color:var(--accent)}
+h2{margin-top:44px;font-size:24px}footer{margin-top:56px;font-size:14px;color:var(--mute)}
+pre.prompt{white-space:pre-wrap}li{margin:6px 0}code{font-size:.92em;overflow-wrap:anywhere}@media(max-width:560px){h1{font-size:32px}.w{padding:28px 16px 48px}table{font-size:14px}th,td{padding:8px 4px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to Prompt Realistic 3D Game Assets with an AI Coding Agent",
+  "description": "Use an AI coding agent and the game-product-design skill to prompt realistic 3D game assets: set up a render harness, describe the scene, check generated meshes, and compare each change at the same frame.",
+  "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/",
+  "inLanguage": "en",
+  "image": "https://raw.githubusercontent.com/AIKitLLC/game-product-design-skills/main/assets/before-after.png",
+  "author": {
+    "@type": "Organization",
+    "name": "AI Kit LLC",
+    "url": "https://ai-kit.net"
+  },
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Install the skill",
+      "text": "Install the game-product-design skill with npx skills add AIKitLLC/game-product-design-skills.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#install"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Search the 3D catalog",
+      "text": "Run the skill's search script with --domain 3d to find the relevant catalog entries and read them in full.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#search"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Let the agent see what it renders",
+      "text": "Set up a local render harness driven by one deterministic clock, then choose the engine before briefing assets or lighting.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#harness"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Write the brief like a location scout",
+      "text": "Describe the setting, light, camera and workflow in plain physical terms, without prescribing shader details.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#brief"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Approve the shape before the materials",
+      "text": "Build procedural assets with re-runnable Blender scripts, check generated meshes, and approve clay renders before adding materials.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#assets"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Check camera, scale, light and materials",
+      "text": "Check scale and camera positions first, verify bounced light, and refine one material at a time.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#refine"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "Review before and after frames, then package",
+      "text": "Get an independent critique, compare fixed frames, and verify replays and measured performance before packaging.",
+      "url": "https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/#review"
+    }
+  ]
+}
+</script>
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+</head>
+<body><div class="w">
+<nav><strong>AI Kit</strong><span><a href="../">Game &amp; product design skills</a> · <a href="https://github.com/AIKitLLC/game-product-design-skills">GitHub</a> · <a href="https://ai-kit.net">ai-kit.net</a></span></nav>
+<main>
+<h1>How to prompt realistic 3D game assets with an AI coding agent</h1>
+<p class="lede">Give the agent a way to inspect its own renders, describe the asset in physical terms, and approve its shape before adding materials. This guide uses the <code>3d</code> domain of the <code>game-product-design</code> skill.</p>
+<p>It draws on all 12 entries in the <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/data/realistic-3d-prompting.csv">realistic 3D prompting catalog</a>. The prompts below are adapted from those entries; for the original prompts, see the <a href="https://x.com/0xMovez/status/2133949526553567667">source article by @0xMovez</a>.</p>
+
+<h2 id="install">1. Install the skill</h2>
+<pre>npx skills add AIKitLLC/game-product-design-skills</pre>
+<p>The agent reads <a href="https://github.com/AIKitLLC/game-product-design-skills/blob/main/skills/game-product-design/MASTER-PROMPT.txt"><code>MASTER-PROMPT.txt</code></a> first, then searches the matching catalog before designing. The search script uses only the Python 3 standard library.</p>
+
+<h2 id="search">2. Search the 3D catalog</h2>
+<p>Run these from the root of a clone of the repository:</p>
+<pre>python3 skills/game-product-design/scripts/search.py --domain 3d --list
+python3 skills/game-product-design/scripts/search.py "AI asset desk" --domain 3d -n 1 --full</pre>
+<p>The search returns <strong>AI Asset Desk (fal, Higgsfield, Tripo) for Characters, Props &amp; VFX</strong>. Add <code>--full</code> to see every column: tool choices, improvement loop, common mistake and source.</p>
+
+<h2 id="harness">3. Let the agent see what it renders</h2>
+<p><strong>Install the 3D Studio &amp; Render Kit</strong> starts with a local Node, Playwright Chromium (WebGPU) and FFmpeg setup. This is the baseline that lets the agent inspect real renders instead of guessing at shaders. Run <code>npm run doctor</code> to check which tools are available, and save before long Blender MCP runs or set <code>BLENDER_MCP_SAFE_MODE=1</code>.</p>
+<p><strong>Render-Look-Fix Harness &amp; Deterministic Clock</strong> puts every moving object, wave, vehicle and camera on one clock, <code>t</code>. The same value of <code>t</code> must always produce the same frame.</p>
+<pre class="prompt">Use the game-product-design skill and its 3d catalog.
+Read &quot;Render-Look-Fix Harness &amp; Deterministic Clock&quot;.
+Build a local render -&gt; screenshot -&gt; critique -&gt; fix harness
+with Node, Playwright Chromium and FFmpeg.
+Drive all movement and the camera from one deterministic clock t.
+Test it on a cube first and capture 6 stills at fixed timestamps.
+After every visual edit, compare the new /proof/ captures with
+the previous ones at identical t. Keep improvements;
+roll back regressions.</pre>
+<p>Then settle the engine. <strong>Choose Engine per Shot (Three.js, Blender, Unreal, C++)</strong> gives a simple starting rule: use Three.js first, move to Blender when geometry gets heavy, and move to Unreal when you need humans that move like humans. Choose before briefing assets or lighting. For browser games, the catalog recommends Three.js. For open worlds, <strong>Unreal Engine 5.9 Open Worlds with Unreal MCP</strong> asks for a simple-mesh blockout and three viewport screenshots before detail is added. The Engine-Free C++ Renderer &amp; Style Library is for offline films and cinematics, not real-time play.</p>
+
+<h2 id="brief">4. Write the brief like a location scout</h2>
+<p><strong>Location-Scout Scene Brief &amp; Subagent Team Split</strong> divides the brief into four blocks: <code>[SETTING]</code>, <code>[LIGHT]</code>, <code>[CAMERA]</code> and <code>[WORKFLOW]</code>. Describe physical materials, wear, light direction and temperature, camera stance and the event taking place. Leave shader implementation out of the brief. Bracketed text is for you to replace.</p>
+<pre class="prompt">[SETTING]
+Create [asset] for [location].
+Materials: [physical materials]. Wear: [where and how it shows use].
+Dimensions: [real dimensions in meters].
+
+[LIGHT]
+[Direction and temperature of the light].
+
+[CAMERA]
+[Where the camera stands and what it sees].
+Event: [what is happening in the frame].
+
+[WORKFLOW]
+Show wireframe and clay passes first, and wait for my approval
+before adding materials.
+Time budget: [2–6 hours].</pre>
+<p>If several agents work in parallel, agree on dimensions, material slots and pivot names first, and give each agent its own files. A separate read-only QA agent walks the scene and writes issues to <code>/proof/qa.md</code> without editing code.</p>
+
+<h2 id="assets">5. Approve the shape before the materials</h2>
+<p><strong>Blender 5.2 Procedural Python Scripts over MCP</strong> asks for modular Python scripts in <code>/blender/</code>, one per layer, such as terrain, architecture or props. Each script must run from an empty <code>.blend</code> file. Use real meters, and make sure nothing floats or intersects. After each layer, render wide, eye-level and close-up views at 960px in Eevee. Approve the clay shapes and scale before texturing; only then export the GLB for Three.js or render the final Cycles pass.</p>
+<p><strong>AI Asset Desk (fal, Higgsfield, Tripo) for Characters, Props &amp; VFX</strong> keeps procedural code for architecture, water and light, and uses generative tools for faces, cloth, detailed hero props, rigged characters and VFX. A generated asset goes from a clean reference image to a 3D mesh, then through Blender cleanup and a scale check before it is rigged or imported.</p>
+<pre class="prompt">Use the game-product-design skill and read the full entry
+&quot;AI Asset Desk (fal, Higgsfield, Tripo) for Characters, Props &amp; VFX&quot;.
+Create [asset] for my [engine] project.
+Start with a clean product-style reference image, then generate the mesh.
+Reject meshes with melted details, open holes or baked-in lighting;
+retry once with a cleaner reference.
+Clean the mesh in Blender and place it at real scale.
+Save clay and final renders at 960px to /proof/assets/.
+Ask for my approval before spending more than [N] paid credits.</pre>
+<p>For characters, the same entry uses Tripo H3.5 with Smart Mesh P2.0, a 65-bone Mixamo Humanoid rig and GLB animations that stay in place. For VFX, it generates a 4-second clip on pure black, slices it into a sprite sheet and drives a real scene light from frame brightness.</p>
+
+<h2 id="refine">6. Check camera, scale, light and materials</h2>
+<p><strong>Camera, Scale, Lighting &amp; Material Discipline</strong> uses <code>+Y</code> up, <code>+Z</code> front and the ground at <code>y = 0</code>. Put cameras where a person would stand, at an eye height of 1.6 m. Adding more bloom, fog or shiny wet shaders only masks errors in scale, lighting and materials.</p>
+<pre class="prompt">Read &quot;Camera, Scale, Lighting &amp; Material Discipline&quot; in the 3d catalog.
+Show 3 human-height framings before changing materials.
+Fix the camera and exposure, change the sunlit floor color
+(for example, blue to red), and show the shaded wall
+with the floor out of frame so I can check the bounce light.
+Then inspect 4K close-ups for uniform roughness, razor-sharp edges,
+repeating textures and scale drift.
+Refine one material per pass.</pre>
+<p>For a playable browser scene, <strong>Photoreal Browser GI &amp; Walkable Bodycam Scenes</strong> suggests starting with one room built from real photo references. Walk the full 360 degrees and check close-ups, the floor and feet, and the reverse angle. Every angle should look as convincing as the opening shot.</p>
+
+<h2 id="review">7. Review before and after frames, then package</h2>
+<p><strong>Time-Boxed Persistent Mode, Director Notes &amp; Second-Model Critic</strong> gives the agent a time budget of 2–6 hours. Check in twice: 15–20 minutes in, to approve the blockout framing, and right before final export, on 4K close-ups. Send plain notes, as a director would.</p>
+<pre class="prompt">Pause new features and render 6 proof stills at 4K.
+Have a second model list the top 10 things that break the illusion,
+ranked, with timestamps and without technical jargon.
+Fix the top 5.
+Re-render the identical frames and show them side by side.</pre>
+<p>Before shipping a browser game, follow <strong>Deterministic Replay Testing &amp; Browser Packaging</strong>. Replay a recorded run under different lighting and weather and confirm that contact events happen on the same ticks. Aim for an offline HTML build under 15 MB, check any trailer with ffprobe, and measure FPS at 1080p on the target machine instead of reporting performance you have not measured.</p>
+
+<h2 id="mistakes">Common mistakes in the 3D catalog</h2>
+<table>
+<tr><th>Catalog entry</th><th>Common mistake</th></tr>
+<tr><td><strong>Install the 3D Studio &amp; Render Kit</strong></td><td>Prompting like a landing-page builder ('make me a 3D game') with no render harness or MCP wiring, getting a grey box with a capsule character and quitting before the visual critique loop can run.</td></tr>
+<tr><td><strong>Choose Engine per Shot (Three.js, Blender, Unreal, C++)</strong></td><td>Picking the wrong engine for the shot (forcing Unreal web export for a browser walk, or hand-coding organic human faces in raw Three.js) and burning hours fighting tool limits instead of refining the scene.</td></tr>
+<tr><td><strong>Render-Look-Fix Harness &amp; Deterministic Clock</strong></td><td>Asking the agent to write shader code blind without a screenshot harness or deterministic clock, making it impossible for the model to see CG defects or prove whether a lighting pass actually improved the same frame.</td></tr>
+<tr><td><strong>Location-Scout Scene Brief &amp; Subagent Team Split</strong></td><td>Prompting like a landing-page builder or prescribing shader implementation details ('add bloom and planar reflections') in the brief, which boxes the agent into amateur assumptions and causes subagents to overwrite each other's files.</td></tr>
+<tr><td><strong>Time-Boxed Persistent Mode, Director Notes &amp; Second-Model Critic</strong></td><td>Micromanaging every line of shader code or letting a 4-hour Persistent run proceed with zero blockout check-in—either choking iteration or discovering too late that framing and atmosphere drifted in the wrong direction.</td></tr>
+<tr><td><strong>Blender 5.2 Procedural Python Scripts over MCP</strong></td><td>Editing a live .blend file destructively or jumping straight to photoreal Cycles materials before validating silhouette, real-meter scale, and grounding in clay—hiding structural errors under expensive shaders.</td></tr>
+<tr><td><strong>AI Asset Desk (fal, Higgsfield, Tripo) for Characters, Props &amp; VFX</strong></td><td>Trying to procedurally code human faces/cloth in raw Three.js OR dropping uncleaned AI-generated meshes with baked lighting, non-manifold holes, and mismatched scale straight into the scene without a Blender clay check or credit budget cap.</td></tr>
+<tr><td><strong>Unreal Engine 5.9 Open Worlds with Unreal MCP</strong></td><td>Skipping the simple-mesh blockout or stat unit performance checks while stuffing unoptimized assets into Unreal—or targeting Unreal 5.9's experimental web export when a Three.js browser build is the shorter, reliable road.</td></tr>
+<tr><td><strong>Engine-Free C++ Renderer &amp; Style Library</strong></td><td>Spending hours path-tracing final material samples before validating layout in wireframe and shapes/light in clay, or using engine-free C++ when users actually need interactive real-time browser walkthroughs.</td></tr>
+<tr><td><strong>Photoreal Browser GI &amp; Walkable Bodycam Scenes</strong></td><td>Building single-camera forced-perspective scenes with flat 2D cutouts, dark scenes hiding behind a player flashlight, or starting with an entire city before one room's bounce light and materials look real.</td></tr>
+<tr><td><strong>Camera, Scale, Lighting &amp; Material Discipline</strong></td><td>Adding heavier bloom, fog, or shiny wet shaders to mask a floating drone camera, wrong architectural scale, fake single-bounce lighting, or uniformly smooth plastic materials.</td></tr>
+<tr><td><strong>Deterministic Replay Testing &amp; Browser Packaging</strong></td><td>Shipping an unmeasured '60+ FPS' demo with non-deterministic physics, browser chrome/cursors left in the trailer, broken audio sync, or bloated multi-hundred-MB asset bundles that nobody can open.</td></tr>
+</table>
+
+<p><a class="cta" href="https://github.com/AIKitLLC/game-product-design-skills">Get the skill on GitHub</a></p>
+<p>Related guide: <a href="../ai-game-looks-cheap-fix/">Why AI-built games look cheap, and 12 prompts to fix it</a>.</p>
+</main>
+<footer>Source for the realistic 3D prompting catalog: <a href="https://x.com/0xMovez/status/2133949526553567667">@0xMovez</a>, "GPT-6.3 Astra: how to build a realistic 3D Studio (full prompting course)". MIT license. <a href="https://ai-kit.net">ai-kit.net</a></footer>
+</div></body>
+</html>

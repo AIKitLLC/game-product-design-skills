@@ -40,6 +40,7 @@ Step-by-step pages, each with prompts you can paste into your coding agent:
 - [How to balance a game economy with an AI coding agent](https://aikitllc.github.io/game-product-design-skills/balance-game-economy-ai-agent/) (economy)
 - [How to map your game on one page with an AI coding agent](https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/) (maps)
 - [How to add game mechanics to a product (SaaS/app) with an AI coding agent](https://aikitllc.github.io/game-product-design-skills/gamify-product-ai-agent/) (tactics)
+- [How to prompt realistic 3D game assets with an AI coding agent](https://aikitllc.github.io/game-product-design-skills/realistic-3d-game-assets-ai-agent/) (3d)
 
 ## Search
 
