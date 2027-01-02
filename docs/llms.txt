@@ -22,6 +22,7 @@ Use it when designing or reviewing game loops, retention, progression, economies
 ## Guides
 
 - [One-page game design with an AI agent](https://aikitllc.github.io/game-product-design-skills/one-page-game-design-ai-agent/)
+- [Balance a game economy with an AI agent](https://aikitllc.github.io/game-product-design-skills/balance-game-economy-ai-agent/)
 
 ## Optional
 
