@@ -52,6 +52,14 @@
       "category": "motion-3d",
       "stage": "stage-5-motion-3d",
       "file": "data/realistic-3d-prompting.csv"
+    },
+    {
+      "domain": "garment",
+      "title": "Garment & Cloth Simulation Pipeline",
+      "entries": 18,
+      "category": "motion-3d",
+      "stage": "stage-5-motion-3d",
+      "file": "data/garment-cloth-pipeline.csv"
     }
   ]
 }

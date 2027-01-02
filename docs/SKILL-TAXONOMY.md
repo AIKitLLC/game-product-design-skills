@@ -6,7 +6,7 @@ The catalogs are organized in three levels so an agent can pick the right one be
 
 - **Level 0 — Workflow stage**: where in the 8-step master prompt workflow the catalog helps.
 - **Level 1 — Category**: `product-strategy`, `game-design`, `motion-3d`.
-- **Level 2 — Domain**: the six searchable catalogs in this skill.
+- **Level 2 — Domain**: the seven searchable catalogs in this skill.
 
 ## Map
 
@@ -18,6 +18,7 @@ The catalogs are organized in three levels so an agent can pick the right one be
 | Stage 4 · Behavior | `game-design` | `economy` | 10 | Sinks, faucets, pricing, scarcity, durability, crafting, restocking, inflation, risk, endgame |
 | Stage 5 · Motion, 3D and polish | `game-design` | `polish` | 12 | Style consistency, color, type, space, depth, sound, reward animation, onboarding, scope, playtesting |
 | Stage 5 · Motion, 3D and polish | `motion-3d` | `3d` | 12 | Studio setup, engine choice, render-look-fix loop, briefs, Blender, asset desk, Unreal, C++ renderer, packaging |
+| Stage 5 · Motion, 3D and polish | `motion-3d` | `garment` | 18 | Reference analysis, patterns and mesh, character fitting, fabric materials and physics, cloth solve, preview and preflight, agent API, cache export, proof, delivery |
 
 ## Browse
 

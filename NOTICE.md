@@ -20,8 +20,9 @@ The catalogs summarize and organize ideas from public posts, and add AI Kit's ow
 | polish | [@leolee_log](https://x.com/leolee_log/status/2138579163963633759), 12 tricks so AI-made games no longer look cheap |
 | maps | [@1DavidNorman](https://x.com/1DavidNorman/status/2138721824376512559), 19 illustrated one-page game system maps (method by Stone Librande) |
 | 3d | [@0xMovez](https://x.com/0xMovez/status/2133949526553567667), realistic 3D Studio prompting course |
+| garment | [@Jackmudr](https://x.com/Jackmudr/status/2139268655607332972), garment AI agent breakdown, quoting [@bachxth](https://x.com/bachxth/status/2139145244860137520); [zhojyu/nedo](https://github.com/zhojyu/nedo) (Apache-2.0), [Ni-zav/nedo-blender](https://github.com/Ni-zav/nedo-blender) (GPL-3.0-or-later), [sanjiayi314/nedo-character-physics](https://github.com/sanjiayi314/nedo-character-physics) (Apache-2.0), [LUKE-hyungjin/newton-blender](https://github.com/LUKE-hyungjin/newton-blender) |
 | 3d, polish | Facebook group *Vibe Code kiếm cơm*, shared prompt file for upgrading AI game graphics to AAA quality |
 
-The exact prompt templates from the @0xMovez article are not reproduced in this repository; the catalog links to the original article instead.
+The exact prompt templates from the @0xMovez article are not reproduced in this repository; the catalog links to the original article instead. The prompt in the @Jackmudr post is restated in AI Kit's own words in the garment catalog. No code from the NeDO projects is included.
 
 The before/after image in `assets/` is an illustration made by AI Kit to show polish rules. It is not a screenshot of a real product.
